@@ -13,7 +13,7 @@ Hi there! 👋 My name is Laiba and I am an IT student at Air University, Islama
     <a href="https://mail.google.com/mail/?view=cm&fs=1&to=laibaahmarmalik@gmail.com" target="_blank">
         <img alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
     </a>
-    <a href="https://github.com/laibaahmar" target="_blank">
+    <a href="https://github.com/laiba-ahmar" target="_blank">
         <img alt="Gmail"
             src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
     </a>
