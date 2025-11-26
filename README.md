@@ -2,7 +2,7 @@
         width="35"></h1>
 
 ## 💁‍♀️ About me
-Hi there! 👋 My name is Laiba and I am an IT student at Air University, Islamabad. My passion lies in web development and I am a proactive learner and enjoy staying up to date with the latest trends and developments in the field of computer science. I am also a team player and a creative developer who is always looking for ways to improve and take on new challenges. I have a love for the beauty of the clouds and sky and I often capture their stunning visuals.
+Hi there! 👋 My name is Laiba and I am an IT student at Air University, Islamabad. My passion lies in web amd mobile application development and I am a proactive learner and enjoy staying up to date with the latest trends and developments in the field of computer science. I am also a team player and a creative developer who is always looking for ways to improve and take on new challenges. I have a love for the beauty of the clouds and sky and I often capture their stunning visuals.
 
 ## 👯 Connect with me
 <p>
